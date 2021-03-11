@@ -36,6 +36,7 @@
 [---Cost Impact](https://github.com/smaranneducations/BI_Comprehensive/wiki/Cost-Impact)<br/>
 [----Pay as you go , reserved](https://github.com/smaranneducations/BI_Comprehensive/wiki/Pay-as-you-go-,-reserved)<br/>
 [---Archival](https://github.com/smaranneducations/BI_Comprehensive/wiki/Archival)<br/>
+[---Business continuity](https://github.com/smaranneducations/BI_Comprehensive/wiki/Business-continuity)<br/>
 [---Logging and monitoring](https://github.com/smaranneducations/BI_Comprehensive/wiki/Logging-and-monitoring)<br/>
 [---Products and vendors](https://github.com/smaranneducations/BI_Comprehensive/wiki/Products-and-vendors)<br/>
 [---change management](https://github.com/smaranneducations/BI_Comprehensive/wiki/change-management)<br/>
@@ -67,3 +68,8 @@
 [User community setup](https://github.com/smaranneducations/BI_Comprehensive/wiki/User-community-setup)<br/>
 
 [Operations Lifetime](https://github.com/smaranneducations/BI_Comprehensive/wiki/Operations-Lifetime)<br/>
+[-SLAs](https://github.com/smaranneducations/BI_Comprehensive/wiki/SLAs)<br/>
+[-Priorities](https://github.com/smaranneducations/BI_Comprehensive/wiki/Priorities)<br/>
+[-Ticket management](https://github.com/smaranneducations/BI_Comprehensive/wiki/Ticket-management)<br/>
+[-Round the clock](https://github.com/smaranneducations/BI_Comprehensive/wiki/Round-the-clock)<br/>
+[-Status reporting and controls](https://github.com/smaranneducations/BI_Comprehensive/wiki/Status-reporting-and-controls)<br/>
