@@ -34,14 +34,33 @@
 [---Fault tolerance/high availability](https://github.com/smaranneducations/BI_Comprehensive/wiki/Fault-tolerance-high-availability)<br/>
 [---Agility (Monolithic/Microservice)](https://github.com/smaranneducations/BI_Comprehensive/wiki/Agility-(Monolithic-Microservice))<br/>
 [---Cost Impact](https://github.com/smaranneducations/BI_Comprehensive/wiki/Cost-Impact)<br/>
+[----Pay as you go , reserved](https://github.com/smaranneducations/BI_Comprehensive/wiki/Pay-as-you-go-,-reserved)<br/>
 [---Archival](https://github.com/smaranneducations/BI_Comprehensive/wiki/Archival)<br/>
 [---Logging and monitoring](https://github.com/smaranneducations/BI_Comprehensive/wiki/Logging-and-monitoring)<br/>
 [---Products and vendors](https://github.com/smaranneducations/BI_Comprehensive/wiki/Products-and-vendors)<br/>
 [---change management](https://github.com/smaranneducations/BI_Comprehensive/wiki/change-management)<br/>
 [---Documentation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Documentation)<br/>
 [--Storage](https://github.com/smaranneducations/BI_Comprehensive/wiki/Storage)<br/>
+[---Object storage](https://github.com/smaranneducations/BI_Comprehensive/wiki/Object-storage)<br/>
+[---database](https://github.com/smaranneducations/BI_Comprehensive/wiki/database)<br/>
+[----SQl](https://github.com/smaranneducations/BI_Comprehensive/wiki/SQl)<br/>
+[----NO SQL](https://github.com/smaranneducations/BI_Comprehensive/wiki/NO-SQL)<br/>
 [--Network](https://github.com/smaranneducations/BI_Comprehensive/wiki/Network)<br/>
+[---Streams](https://github.com/smaranneducations/BI_Comprehensive/wiki/Streams)<br/>
+[---Data synch, Global app](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-synch,-Global-app)<br/>
 [--Compute](https://github.com/smaranneducations/BI_Comprehensive/wiki/Compute)<br/>
+[---serverless](https://github.com/smaranneducations/BI_Comprehensive/wiki/serverless)<br/>
+[---edge](https://github.com/smaranneducations/BI_Comprehensive/wiki/edge)<br/>
+[-Solution Build](https://github.com/smaranneducations/BI_Comprehensive/wiki/Solution-Build)<br/>
+[--ingestion](https://github.com/smaranneducations/BI_Comprehensive/wiki/ingestion)<br/>
+[--User Uploads](https://github.com/smaranneducations/BI_Comprehensive/wiki/User-Uploads)<br/>
+[--Data Transformation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Transformation)<br/>
+[--Data validation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-validation)<br/>
+[--Data enrichment](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-enrichment)<br/>
+[--Reporting setup](https://github.com/smaranneducations/BI_Comprehensive/wiki/Reporting-setup)<br/>
+[--Simulation scenarios setup](https://github.com/smaranneducations/BI_Comprehensive/wiki/Simulation-scenarios-setup)<br/>
+[--User access and governance](https://github.com/smaranneducations/BI_Comprehensive/wiki/User-access-and-governance)<br/>
+
 
 [Discovering Value](https://github.com/smaranneducations/BI_Comprehensive/wiki/Discovering-Value)<br/>
 
