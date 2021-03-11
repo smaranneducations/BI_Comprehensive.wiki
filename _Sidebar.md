@@ -30,6 +30,15 @@
 [--Setup Log monitors](https://github.com/smaranneducations/BI_Comprehensive/wiki/Setup-Log-monitors)<br/>
 [-Solution design](https://github.com/smaranneducations/BI_Comprehensive/wiki/Solution-design)<br/>
 [--Architecture](https://github.com/smaranneducations/BI_Comprehensive/wiki/Architecture)<br/>
+[---Performance](https://github.com/smaranneducations/BI_Comprehensive/wiki/Performance)<br/>
+[---Fault tolerance/high availability](https://github.com/smaranneducations/BI_Comprehensive/wiki/Fault-tolerance-high-availability)<br/>
+[---Agility (Monolithic/Microservice)](https://github.com/smaranneducations/BI_Comprehensive/wiki/Agility-(Monolithic-Microservice))<br/>
+[---Cost Impact](https://github.com/smaranneducations/BI_Comprehensive/wiki/Cost-Impact)<br/>
+[---Archival](https://github.com/smaranneducations/BI_Comprehensive/wiki/Archival)<br/>
+[---Logging and monitoring](https://github.com/smaranneducations/BI_Comprehensive/wiki/Logging-and-monitoring)<br/>
+[---Products and vendors](https://github.com/smaranneducations/BI_Comprehensive/wiki/Products-and-vendors)<br/>
+[---change management](https://github.com/smaranneducations/BI_Comprehensive/wiki/change-management)<br/>
+[---Documentation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Documentation)<br/>
 [--Storage](https://github.com/smaranneducations/BI_Comprehensive/wiki/Storage)<br/>
 [--Network](https://github.com/smaranneducations/BI_Comprehensive/wiki/Network)<br/>
 [--Compute](https://github.com/smaranneducations/BI_Comprehensive/wiki/Compute)<br/>
