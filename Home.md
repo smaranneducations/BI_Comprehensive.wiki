@@ -11,13 +11,13 @@ As part of the project, I will engage with multiple entities/people who might br
 
 Broad categories that is attempted to be covered, as we progress we will keep on drilling down to more granular levels. Though will try to contain topics count within 100.
 
-1. Acquiring Sponsorship/Revenue
-2. Setting up a Team
-3. Engaging Third party Providers
-4. Solution delivery
-5. Discovering Value
-6. User community setup
-7. Operations Lifetime
+Acquiring Sponsorship/Revenue
+Setting up a Team
+Engaging Third party Providers
+Solution delivery
+Discovering Value
+User community setup
+Operations Lifetime
 
 
  
