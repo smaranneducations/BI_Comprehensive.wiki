@@ -1,4 +1,4 @@
-# BI & Data Intensive Applications, a comprehensive Overview
+# BI, Analytics & Data Intensive Applications, a comprehensive Overview
 
 Data is the building block of all abstractions around us ,after all its all about abstractions; abstraction of electrons in a atom to abstraction of planets around the sun.
 There is so much that can be discussed about data and information, we can easily lose track of the message that we want to cover in this content.
