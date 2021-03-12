@@ -18,6 +18,11 @@
 
 [Solution delivery](https://github.com/smaranneducations/BI_Comprehensive/wiki/Solution-delivery)<br/>
 [++Business requirement sign off](https://github.com/smaranneducations/BI_Comprehensive/wiki/Business-requirement-sign-off)<br/>
+[++++User Profiles/Roles](https://github.com/smaranneducations/BI_Comprehensive/wiki/User-Profiles)<br/>
+[++++Data sources](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-sources)<br/>
+[++++Data sets](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-sets)<br/>
+[++++Drivers/Measures/KPIs](https://github.com/smaranneducations/BI_Comprehensive/wiki/Drivers-Measures-KPIs)<br/>
+[++++Master data/Metadata](https://github.com/smaranneducations/BI_Comprehensive/wiki/Master-data-Metadata)<br/>
 [++Project Plan and roadmap](https://github.com/smaranneducations/BI_Comprehensive/wiki/Project-Plan-and-roadmap)<br/>
 [++++cost](https://github.com/smaranneducations/BI_Comprehensive/wiki/cost)<br/>
 [++++Resource](https://github.com/smaranneducations/BI_Comprehensive/wiki/Resource)<br/>
@@ -31,6 +36,7 @@
 [++Solution design](https://github.com/smaranneducations/BI_Comprehensive/wiki/Solution-design)<br/>
 [++++Architecture](https://github.com/smaranneducations/BI_Comprehensive/wiki/Architecture)<br/>
 [++++++Performance](https://github.com/smaranneducations/BI_Comprehensive/wiki/Performance)<br/>
+[++++++Streaming Data/Batch data](https://github.com/smaranneducations/BI_Comprehensive/wiki/Streaming-Data-Batch-data)<br/>
 [++++++Fault tolerance/high availability](https://github.com/smaranneducations/BI_Comprehensive/wiki/Fault-tolerance-high-availability)<br/>
 [++++++Agility (Monolithic/Microservice)](https://github.com/smaranneducations/BI_Comprehensive/wiki/Agility-(Monolithic-Microservice))<br/>
 [++++++Cost Impact](https://github.com/smaranneducations/BI_Comprehensive/wiki/Cost-Impact)<br/>
