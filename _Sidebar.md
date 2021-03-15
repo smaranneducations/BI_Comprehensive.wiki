@@ -59,7 +59,12 @@
 [++++++serverless](https://github.com/smaranneducations/BI_Comprehensive/wiki/serverless)<br/>
 [++++++edge](https://github.com/smaranneducations/BI_Comprehensive/wiki/edge)<br/>
 [++Solution Build](https://github.com/smaranneducations/BI_Comprehensive/wiki/Solution-Build)<br/>
+[++++Data Dictionary, Business Glossary or Catalog](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Dictionary,-Business-Glossary-or-Catalog)<br/>
 [++++ingestion](https://github.com/smaranneducations/BI_Comprehensive/wiki/ingestion)<br/>
+[++++Data Validation engine](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Validation-engine)<br/>
+[++++++Data Validation-Rule Based](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Validation-engine)<br/>
+[++++++Data Validation-Heuristic](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Validation-Heuristic)<br/>
+[++++++++Anomaly Detection](https://github.com/smaranneducations/BI_Comprehensive/wiki/Anomaly-Detection)<br/>
 [++++User Uploads](https://github.com/smaranneducations/BI_Comprehensive/wiki/User-Uploads)<br/>
 [++++Data Transformation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-Transformation)<br/>
 [++++Data validation](https://github.com/smaranneducations/BI_Comprehensive/wiki/Data-validation)<br/>
